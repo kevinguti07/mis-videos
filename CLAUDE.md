@@ -42,6 +42,12 @@ Si no te pido otra cosa, aplica siempre este estilo:
 | Efectos de sonido | Sutiles (**whoosh, pop, ding**) y sincronizados con los cortes y los cambios de zoom: whoosh en los cortes, pop al aparecer palabras clave, ding en los momentos destacados. Pon el volumen bajo (unos -18 a -12 dB respecto a la voz) y no los pongas en cada corte si saturan. |
 | Música | De fondo, suave y a volumen bajo (unos -25 a -20 dB), con *ducking* bajo la voz y entrada y salida en fundido. La voz siempre debe entenderse con claridad. |
 
+Banco de efectos incluido en `assets/sfx/`: 18 efectos de Pixabay (licencia Pixabay: uso comercial libre y sin atribución; ver `assets/sfx/CREDITS.md`). En `assets/sfx/manifest.json` está la duración y el uso recomendado de cada uno. Los más útiles para este estilo:
+- Cortes: `whoosh-short.mp3` y `whoosh.mp3`.
+- Palabras clave: `pop.mp3` y `click-soft.mp3`.
+- "Ding" en momentos destacados: `ping.mp3` y `chime.mp3`.
+- Golpes de énfasis: `impact-bass-1.mp3` y `riser.mp3`.
+
 Usa solo música y efectos que yo proporcione o que sean libres de derechos con una licencia verificable, y dime de dónde salió cada uno. Si no hay ninguno disponible, pregúntame antes de seguir.
 
 Flujo recomendado:
