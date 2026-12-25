@@ -9,6 +9,10 @@ En `.claude/skills/`:
 - `video-editing`: cortes de silencio, subtítulos, textos y velocidad con ffmpeg y Whisper. Sus scripts están en `.claude/skills/video-editing/scripts/`.
 - `remotion-*`: composición y animación en React (zooms, subtítulos animados, render final). Empieza por `remotion-best-practices`.
 - `ffmpeg`: recetas de conversión, recorte, audio y compresión.
+- `beat-sync-editing` (iart-ai/motion-design-skills): cortes y rampas de velocidad al ritmo de la música. Ideal para clips de juegos.
+- `short-form-video` (iart-ai/tiktok-video-skills): gancho, ritmo y retención en vertical.
+- `animation-principles` (iart-ai/motion-design-skills): curvas y tiempos de animación.
+- `sound-effects` (barty-bart/motion-graphics): colocación y medición de efectos. Sus sonidos (`sfx/*.ogg`) no están en el repositorio: usa `assets/sfx/`. El volumen final sigue siendo -14 LUFS, no los -16 de la skill.
 - `find-skills`: buscar skills nuevas. Revisa siempre su repositorio y pide confirmación antes de instalar una.
 
 ## 1. Preparar el entorno antes de editar
@@ -18,6 +22,7 @@ Antes de tocar cualquier video, comprueba estas herramientas e instala las que f
 ```bash
 command -v ffmpeg  || (apt-get update && apt-get install -y ffmpeg)
 command -v whisper || pip install -U openai-whisper
+python3 -c "import librosa, scenedetect" 2>/dev/null || pip install -U librosa scenedetect soundfile matplotlib
 node --version     # Node.js 18 o superior
 ```
 
@@ -63,3 +68,7 @@ Flujo recomendado:
 - **Espera siempre a que adjunte o suba mi video antes de empezar a editar.** Si no hay video, pídemelo y no hagas nada más.
 - **Nunca generes videos con contenido inventado**: nada de metraje, voces, avatares ni guiones creados por IA que sustituyan a mi material. Solo se edita lo que yo entrego.
 - Guarda los archivos intermedios fuera del repositorio o en carpetas ignoradas por git. No hagas commit de los videos salvo que te lo pida.
+
+## Plantilla de Reel
+
+`plantilla-reel/` tiene el estilo ya montado en Remotion y los scripts de color, guion y mezcla. Lee su `README.md` y parte de ella para los videos nuevos.
