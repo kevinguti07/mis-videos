@@ -12,7 +12,7 @@ En `.claude/skills/`:
 - `beat-sync-editing` (iart-ai/motion-design-skills): cortes y rampas de velocidad al ritmo de la música. Ideal para clips de juegos.
 - `short-form-video` (iart-ai/tiktok-video-skills): gancho, ritmo y retención en vertical.
 - `animation-principles` (iart-ai/motion-design-skills): curvas y tiempos de animación.
-- `sound-effects` (barty-bart/motion-graphics): colocación y medición de efectos. Sus sonidos (`sfx/*.ogg`) no están en el repositorio: usa `assets/sfx/`. El volumen final sigue siendo -14 LUFS, no los -16 de la skill.
+- `sound-effects` (barty-bart/motion-graphics): colocación y medición de efectos. Incluye 109 sonidos CC0 en `sfx/` (catálogo en `sfx/manifest.json`), que se suman a los de `assets/sfx/`. El volumen final sigue siendo -14 LUFS, no los -16 de la skill.
 - `find-skills`: buscar skills nuevas. Revisa siempre su repositorio y pide confirmación antes de instalar una.
 
 ## 1. Preparar el entorno antes de editar
